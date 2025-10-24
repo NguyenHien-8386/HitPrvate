@@ -1,6 +1,5 @@
 package Bai_1;
 
-import java.util.Collections;
 import java.util.Scanner;
 
 public class Main {
